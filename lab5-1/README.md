@@ -40,7 +40,7 @@ for (unsigned int y = args->threadId; y < args->height; y += args->numThreads) {
 }
 ```
 
-## 2. Результаты 
+## Результаты 
 В ходе работы сравнивались два алгоритма распределения работы: статический блочный (Block) и циклический с чередованием строк (Interleaved). Замеры проводились для двух разных областей фрактала (View 1 и View 2).
 
 | Кол-во потоков | View 1 (Block) | View 1 (Interleaved) | View 2 (Block) | View 2 (Interleaved) |
